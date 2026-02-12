@@ -1,0 +1,58 @@
+meta {
+  name: submit-answer
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{API_URL}}/api/quiz/submit-answer
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "quiz_id": 1,
+      "start_time": "2023-10-01 10:37:37",
+      "responses": [
+          {
+              "question_id": 9,
+              "answers": [
+                  {
+                      "answer_id": 8
+                  }
+              ]
+          },
+          {
+              "question_id": 10,
+              "answers": [
+                  {
+                      "answer_id": 13
+                  }
+              ]
+          },
+          {
+              "question_id": 11,
+              "answers": [
+                  {
+                      "answer_id": 18
+                  }
+              ]
+          }
+      ]
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

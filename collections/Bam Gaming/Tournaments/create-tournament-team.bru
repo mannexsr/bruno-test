@@ -1,0 +1,31 @@
+meta {
+  name: create-tournament-team
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{API_URL}}/api/player/create-tournament-team
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "tournament_id": "22",
+      "team_id": "1"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

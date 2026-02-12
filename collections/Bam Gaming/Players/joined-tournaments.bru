@@ -1,0 +1,23 @@
+meta {
+  name: joined-tournaments
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://bam-gaming.test/api/tournament/joined-tournaments
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+}
+
+auth:bearer {
+  token: 17|NWyiWYROWEHcKtBTL27LTQN8EmfPnqrWCKnoaZWx
+}
+
+settings {
+  encodeUrl: true
+}

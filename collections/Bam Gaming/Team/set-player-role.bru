@@ -1,0 +1,33 @@
+meta {
+  name: set-player-role
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{API_URL}}/api/player/set-player-role
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "tournament_team_id": "1",
+      "player_id": "22",
+      "game_role_ids": [1, 2, 3]
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

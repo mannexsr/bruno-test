@@ -1,0 +1,45 @@
+meta {
+  name: update-profile
+  type: http
+  seq: 8
+}
+
+put {
+  url: {{API_URL}}/api/player/update-profile
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 17|NWyiWYROWEHcKtBTL27LTQN8EmfPnqrWCKnoaZWx
+}
+
+body:json {
+  {
+      "fullname": "Emmanuel Jaworski",
+      "birth_date": "10/01/1992",
+      "email": "emman92@gmail.com",
+      "age": 48,
+      "street": "Block 1",
+      "purok": "Ilang2x",
+      "brgy": "Bogo",
+      "city": "Dumaguete",
+      "province": "Negros Oriental",
+      "country": "Philippines",
+      "zipcode": "6200",
+      "contact_number": "09234556655",
+      "in_game_name": "emJ92",
+      "team_name": "Team swag",
+      "role_in_game": "tank",
+      "photo_path": null
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

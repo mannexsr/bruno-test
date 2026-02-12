@@ -1,0 +1,30 @@
+meta {
+  name: search-tournament-team
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{API_URL}}/api/team/search-tournament-team
+  body: json
+  auth: bearer
+}
+
+headers {
+  Content-Type: application/json
+  Accept: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "team_name": "team kusgan"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

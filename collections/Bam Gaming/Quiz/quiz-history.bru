@@ -1,0 +1,24 @@
+meta {
+  name: quiz-history
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{API_URL}}/api/quiz/quiz-history
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+settings {
+  encodeUrl: true
+}

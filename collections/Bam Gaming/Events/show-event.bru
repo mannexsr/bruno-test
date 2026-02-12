@@ -1,0 +1,26 @@
+meta {
+  name: show-event
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{API_URL}}/api/player/show-event
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "event_id": "2"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

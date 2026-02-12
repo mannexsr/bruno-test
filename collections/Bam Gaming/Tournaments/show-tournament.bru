@@ -1,0 +1,23 @@
+meta {
+  name: show-tournament
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{API_URL}}/api/show-tournament/16?event_id=1
+  body: none
+  auth: none
+}
+
+params:query {
+  event_id: 1
+}
+
+headers {
+  Accept: application/json
+}
+
+settings {
+  encodeUrl: true
+}

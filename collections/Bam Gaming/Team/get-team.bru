@@ -1,0 +1,30 @@
+meta {
+  name: get-team
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{API_URL}}/api/team/get-team
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "team_id": "7"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

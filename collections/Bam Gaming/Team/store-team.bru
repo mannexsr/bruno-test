@@ -1,0 +1,30 @@
+meta {
+  name: store-team
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{API_URL}}/api/player/store-team
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "name": "team kusgan"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

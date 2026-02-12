@@ -1,0 +1,23 @@
+meta {
+  name: show-player-profile
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{API_URL}}/api/player/show-profile
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+}
+
+auth:bearer {
+  token: 14|DqlHbD5fCSF6UbJhjUB1YZzIemHUxZgvqICUNBuR
+}
+
+settings {
+  encodeUrl: true
+}

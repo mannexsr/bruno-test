@@ -1,0 +1,15 @@
+meta {
+  name: report-event
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{API_URL}}/api/player/report-event
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

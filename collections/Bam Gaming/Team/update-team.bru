@@ -1,0 +1,32 @@
+meta {
+  name: update-team
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{API_URL}}/api/team/update-team
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "id": 7,
+      "name": "team buglasan",
+      "description": "Buglasan Tournament is going on"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

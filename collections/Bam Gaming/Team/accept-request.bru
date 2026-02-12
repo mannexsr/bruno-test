@@ -1,0 +1,31 @@
+meta {
+  name: accept-request
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{API_URL}}/api/team/accept-request
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "tournament_team_player_id": "9",
+      "player_id": "31"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

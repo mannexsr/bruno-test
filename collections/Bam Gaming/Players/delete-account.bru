@@ -1,0 +1,23 @@
+meta {
+  name: delete-account
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{API_URL}}/api/player/delete-account
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept-Charset: application/json
+}
+
+auth:bearer {
+  token: 17|NWyiWYROWEHcKtBTL27LTQN8EmfPnqrWCKnoaZWx
+}
+
+settings {
+  encodeUrl: true
+}

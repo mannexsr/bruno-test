@@ -1,0 +1,32 @@
+meta {
+  name: accept-invitation
+  type: http
+  seq: 6
+}
+
+put {
+  url: {{API_URL}}/api/tournament/accept-invitation
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "tournament_team_id": "1",
+      "player_id": "22",
+      "status_id": "4"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

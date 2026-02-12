@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Bam Gaming",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

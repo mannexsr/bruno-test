@@ -1,0 +1,30 @@
+meta {
+  name: search-player
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{API_URL}}/api/tournament/search-player
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "game_player_id": "2023-2566163255"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

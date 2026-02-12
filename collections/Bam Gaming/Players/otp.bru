@@ -1,0 +1,25 @@
+meta {
+  name: otp
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{API_URL}}/api/player/otp
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+       "contact_number": "09123456789"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

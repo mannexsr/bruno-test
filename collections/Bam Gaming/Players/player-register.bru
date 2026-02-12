@@ -1,0 +1,44 @@
+meta {
+  name: player-register
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{API_URL}}/api/player/registration
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+}
+
+body:json {
+  {
+      "fullname": "John Swan",
+      "birth_date": "",
+      "email": "",
+      "age": "" ,
+      "street": "",
+      "purok": "",
+      "brgy": "",
+      "city": "",
+      "province": "",
+      "country": "",
+      "zipcode": "",
+      "contact_number": "09123123145",
+      "in_game_name": "Kolld",
+      "team_name": "Team swag",
+      "role_in_game": "tank",
+      "photo_path": null,
+      "status_id": 4
+  }
+  
+  
+  
+}
+
+settings {
+  encodeUrl: true
+}

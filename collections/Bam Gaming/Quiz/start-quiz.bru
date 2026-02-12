@@ -1,0 +1,31 @@
+meta {
+  name: start-quiz
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{API_URL}}/api/player/take-quiz
+  body: json
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+auth:bearer {
+  token: 20|Pd1EA6QPVB5fBiZa5QoYGEAzR2RcN13JqAuJm49U
+}
+
+body:json {
+  {
+      "quiz_id": "1"
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}
